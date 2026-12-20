@@ -1,0 +1,14 @@
+#!/usr/bin/expect -f
+# Starts Claude remote control unattended (used by Termux:Boot).
+# Answers the "Trust this folder?" prompt, which is never saved for the home folder.
+set timeout 90
+set env(IS_SANDBOX) 1
+cd /root
+spawn claude remote-control --permission-mode bypassPermissions
+expect {
+  "confirm" { sleep 1; send "\033\[B"; sleep 1; send "\r"; exp_continue }
+  timeout {}
+  eof { exit 1 }
+}
+set timeout -1
+expect eof
