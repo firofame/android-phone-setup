@@ -26,3 +26,9 @@ Wireless debugging turns off after every restart; turn it on again and `adb conn
 ## Gemini scheduled tasks
 
 Create audio (TTS) schedules from a new conversation in **Task** mode (header shows Gemini Helium). Schedules created in Chat mode run on Gemini Auto, which cannot generate audio or read PDFs, and editing them from Task mode does not change that. Test with long-press → Run now.
+
+The instructions (plans) of the active schedules are in `gemini/`:
+
+- `gemini/quran-ruku.md`: next Quran ruku, Malayalam audio
+- `gemini/fazail-e-amaal.md`: Fazail-e-Amaal, round robin through 6 books
+- `gemini/fazaaile-sadaqaat.md`: Fazaail-e-Sadaqaat, round robin through 7 chapters
