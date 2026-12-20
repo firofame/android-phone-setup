@@ -2,6 +2,8 @@
 
 Scripts for a Vivo Android phone running Termux with a Debian container (proot-distro), Claude Code remote control and ADB over wireless debugging.
 
+Rebuilding on a new phone: see [SETUP.md](SETUP.md).
+
 ## Layout
 
 | Path | Where it lives on the phone | What it does |

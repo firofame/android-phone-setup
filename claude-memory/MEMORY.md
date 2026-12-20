@@ -1,0 +1,1 @@
+- [Gemini schedules need Task mode](gemini-schedules-task-mode.md) — chat-made schedules cannot do audio; create fresh in Task mode
