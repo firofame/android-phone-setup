@@ -6,7 +6,7 @@ Scripts for a Vivo Android phone running Termux with a Debian container (proot-d
 
 | Path | Where it lives on the phone | What it does |
 |---|---|---|
-| `termux-boot/start-claude.sh` | `~/.termux/boot/` in Termux | Runs at startup via Termux:Boot: takes a wake lock, waits for Wi-Fi, starts Claude remote control in Debian. Logs to `~/claude-boot.log`. |
+| `termux-boot/start-claude.sh` | `~/.termux/boot/` in Termux | Runs at startup via Termux:Boot: takes a wake lock, waits for Wi-Fi, starts the T3 Code server (`t3 serve --no-lan`) and Claude remote control in Debian. Logs to `~/claude-boot.log`. |
 | `bin/claude-rc.exp` | `/root/bin/` in Debian | Starts `claude remote-control --permission-mode bypassPermissions` with `IS_SANDBOX=1` and answers the "Trust this folder?" prompt (never saved for the home folder). Needs `expect`. |
 | `phone-debloat/removed.txt` | `/root/phone-debloat/` | Packages removed for the current user. |
 | `phone-debloat/restore.sh` | | Reinstalls everything in `removed.txt`. |
