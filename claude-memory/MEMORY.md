@@ -1,1 +1,2 @@
 - [Gemini schedules need Task mode](gemini-schedules-task-mode.md) — chat-made schedules cannot do audio; create fresh in Task mode
+- [Phone boot startup](phone-boot-startup.md) — Termux:Boot starts T3 + Claude RC; needs abs paths + IS_SANDBOX=1

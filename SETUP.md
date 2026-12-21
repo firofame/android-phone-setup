@@ -41,7 +41,7 @@ t3 project add /root --title "phone (root)"
 `t3 up` cannot install its background service (no systemd in proot), so the server is started by the boot script with `t3 serve --no-lan`. To start it now:
 
 ```sh
-setsid nohup t3 serve --no-lan >> ~/.t3/serve.log 2>&1 < /dev/null &
+IS_SANDBOX=1 setsid nohup t3 serve --no-lan >> ~/.t3/serve.log 2>&1 < /dev/null &
 ```
 
 A new T3 session needs a project in the environment; without one the environment shows in settings but cannot be picked.

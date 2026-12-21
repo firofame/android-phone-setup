@@ -3,8 +3,9 @@
 # Answers the "Trust this folder?" prompt, which is never saved for the home folder.
 set timeout 90
 set env(IS_SANDBOX) 1
+set env(PATH) "/root/.local/bin:$env(PATH)"
 cd /root
-spawn claude remote-control --permission-mode bypassPermissions
+spawn /root/.local/bin/claude remote-control --permission-mode bypassPermissions
 expect {
   "confirm" { sleep 1; send "\033\[B"; sleep 1; send "\r"; exp_continue }
   timeout {}

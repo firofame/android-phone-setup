@@ -7,5 +7,5 @@ sleep 20   # give Wi-Fi time to connect
 LOG=$HOME/claude-boot.log
 echo "=== boot $(date)" >> "$LOG"
 # T3 Code server (T3 Connect). Runs in the background; log in Debian at /root/.t3/serve.log.
-proot-distro login debian -- sh -c 'cd /root && export PATH=/root/.local/bin:$PATH && exec /root/.local/bin/t3 serve --no-lan >> /root/.t3/serve.log 2>&1' &
+proot-distro login debian -- sh -c 'cd /root && export PATH=/root/.local/bin:$PATH IS_SANDBOX=1 && exec /root/.local/bin/t3 serve --no-lan >> /root/.t3/serve.log 2>&1' &
 proot-distro login debian -- /root/bin/claude-rc.exp >> "$LOG" 2>&1
