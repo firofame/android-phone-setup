@@ -24,3 +24,13 @@ The main unknown is whether a cold boot now brings both services up on its own.
 - [ ] Reboot the phone and confirm both services come up: `claude-boot.log` shows remote control past the trust prompt, and `serve.log` shows T3 reachable with a Claude turn that works.
 - [ ] Check that the expect script really answers the trust prompt. The 19 and 20 Dec boot logs end at the prompt, so it is unclear whether remote control started on those days.
 - [ ] Decide whether either service needs restarting when it crashes. Nothing restarts them until the next boot.
+
+## Decisions (why)
+
+- Everything starts from Termux:Boot (wake lock, wait for Wi-Fi) so the phone recovers unattended after reboot.
+- `~/.local/bin` is put on PATH at boot because the T3 server didn't find its tools otherwise.
+- No CI: these are device scripts, tested on the phone.
+
+## Rejected options
+
+- None recorded yet. Add them here as they come up.
