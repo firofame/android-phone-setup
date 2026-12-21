@@ -4,6 +4,8 @@ Scripts for a Vivo Android phone running Termux with a Debian container (proot-d
 
 Rebuilding on a new phone: see [SETUP.md](SETUP.md).
 
+Current state, gotchas and open items: see [HANDOVER.md](HANDOVER.md).
+
 ## Layout
 
 | Path | Where it lives on the phone | What it does |
