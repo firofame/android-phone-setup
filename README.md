@@ -2,9 +2,8 @@
 
 Scripts for a Vivo Android phone running Termux with a Debian container (proot-distro), Claude Code remote control and ADB over wireless debugging.
 
-Rebuilding on a new phone: see [SETUP.md](SETUP.md).
-
-Current state, gotchas and open items: see [HANDOVER.md](HANDOVER.md).
+- [SETUP.md](SETUP.md): rebuild the setup on a phone, step by step, plus troubleshooting.
+- [HANDOVER.md](HANDOVER.md): current state and open items. Read this first when picking up the work.
 
 ## Layout
 
@@ -16,23 +15,7 @@ Current state, gotchas and open items: see [HANDOVER.md](HANDOVER.md).
 | `phone-debloat/restore.sh` | | Reinstalls everything in `removed.txt`. |
 | `phone-debloat/ui.sh` | | Dumps on-screen text with bounds via `uiautomator`. |
 | `phone-debloat/gtype.sh`, `gsend.sh` | | Open a Gemini scheduled task's chat and type a message. |
+| `gemini/*.md` | Google account (not the phone) | Plans of the active Gemini audio schedules: Quran ruku, Fazail-e-Amaal (6 books), Fazaail-e-Sadaqaat (7 chapters). |
+| `claude-memory/` | `/root/.claude/projects/-root/memory/` | Copy of Claude's memory notes for this setup. |
 
-## Startup setup
-
-1. Install Termux:Boot from F-Droid (same source as Termux) and open it once.
-2. Copy `termux-boot/start-claude.sh` to `~/.termux/boot/` and `chmod +x` it.
-3. In Debian: `apt install expect`, copy `bin/claude-rc.exp` to `/root/bin/`, `chmod +x` it.
-4. Exempt Termux and Termux:Boot from battery optimization.
-5. Vivo: Settings → Apps → Autostart → enable Termux and Termux:Boot.
-
-Wireless debugging turns off after every restart; turn it on again and `adb connect localhost:<port>`.
-
-## Gemini scheduled tasks
-
-Create audio (TTS) schedules from a new conversation in **Task** mode (header shows Gemini Helium). Schedules created in Chat mode run on Gemini Auto, which cannot generate audio or read PDFs, and editing them from Task mode does not change that. Test with long-press → Run now.
-
-The instructions (plans) of the active schedules are in `gemini/`:
-
-- `gemini/quran-ruku.md`: next Quran ruku, Malayalam audio
-- `gemini/fazail-e-amaal.md`: Fazail-e-Amaal, round robin through 6 books
-- `gemini/fazaaile-sadaqaat.md`: Fazaail-e-Sadaqaat, round robin through 7 chapters
+The repo holds copies, not links. After changing a live file on the phone, copy it here and push.

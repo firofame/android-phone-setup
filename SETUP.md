@@ -78,7 +78,9 @@ Wireless debugging turns off after every restart and the port changes; reconnect
 
 ## 7. Gemini scheduled tasks
 
-These live in the Google account, not on the phone, so they keep running on any device signed in to the same account. Their plans are in `gemini/` in case they need recreating; create them from a new conversation in **Task** mode.
+These live in the Google account, not on the phone, so they keep running on any device signed in to the same account. Their plans are in `gemini/` in case they need recreating.
+
+Create audio (TTS) schedules from a new conversation in **Task** mode (the header shows Gemini Helium). Schedules created in Chat mode run on Gemini Auto, which cannot generate audio or read PDFs, and editing them from Task mode does not change that. Test one with long-press → Run now.
 
 ## 8. GitHub CLI
 
@@ -87,3 +89,14 @@ gh auth login --web
 ```
 
 Grant only the scopes you need (`repo` is enough for pushing).
+
+## 9. Troubleshooting
+
+Start with the logs: `~/claude-boot.log` in Termux, `/root/.t3/serve.log` in Debian. Most failures come from the boot environment differing from an interactive shell.
+
+- **`couldn't execute "claude"` at boot.** `proot-distro login debian -- <cmd>` skips `.bashrc`, so `~/.local/bin` is not on PATH. Use full paths in anything the boot script starts.
+- **`--dangerously-skip-permissions cannot be used with root`.** The process lacks `IS_SANDBOX=1`. This applies to T3 too, because T3 launches Claude itself.
+- **"Trust this folder?" every start.** Trust is never saved for the home folder; `claude-rc.exp` answers it.
+- **T3 says "NOT reachable" right after start.** The tunnel needs about two minutes; wait for "reachable" in `serve.log` before restarting.
+- **`systemd-inhibit ENOENT` warnings in `serve.log`.** Harmless: proot has no systemd.
+- **Odd times.** The phone is on IST and Debian logs in UTC. `ps` shows process start years as 2023; ignore it.
