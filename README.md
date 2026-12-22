@@ -15,7 +15,7 @@ Scripts for a Vivo Android phone running Termux with a Debian container (proot-d
 | `phone-debloat/restore.sh` | | Reinstalls everything in `removed.txt`. |
 | `phone-debloat/ui.sh` | | Dumps on-screen text with bounds via `uiautomator`. |
 | `phone-debloat/gtype.sh`, `gsend.sh` | | Open a Gemini scheduled task's chat and type a message. |
-| `gemini/*.md` | Google account (not the phone) | Plans of the active Gemini audio schedules: Quran ruku, Fazail-e-Amaal (6 books), Fazaail-e-Sadaqaat (7 chapters). |
+| `gemini/*.md` | Google account (not the phone) | Plans of the active Gemini audio schedules: Quran ruku, Fazail-e-Amaal (6 books), Fazaail-e-Sadaqaat (7 chapters), Sirat Ibn Hisham. |
 | `claude-memory/` | `/root/.claude/projects/-root/memory/` | Copy of Claude's memory notes for this setup. |
 
 The repo holds copies, not links. After changing a live file on the phone, copy it here and push.
