@@ -15,11 +15,12 @@ Work from its transcript. Cover every Quran verse, hadith, story of the Prophet 
 ## 2. Malayalam audio
 
 ```text
-Now make the Malayalam audio of this whole talk (<YouTube URL>), as one MP3. Translate faithfully from the <language> in natural spoken Kerala Muslim Malayalam, one male voice throughout, no summarising and nothing skipped. Use what you learned in the fact check to fix transcript mishearings (names, Arabic, hadith wording), but do not change, correct or comment on what the speaker actually said. Recite Quran and hadith Arabic correctly, followed by the Malayalam meaning. Open with one line saying this is a Malayalam translation of <speaker>'s <title or occasion>. Afterwards check that no part is missing, repeated or silent, and tell me the length.
+Now make the Malayalam audio of this whole talk (<YouTube URL>), as one MP3. Translate faithfully from the <language> in natural spoken Kerala Muslim Malayalam, one male voice throughout, no summarising and nothing skipped. Use what you learned in the fact check to fix transcript mishearings (names, Arabic, hadith wording), but do not change, correct or comment on what the speaker actually said. Recite Quran and hadith Arabic correctly, followed by the Malayalam meaning. Open with one line saying this is a Malayalam translation of <speaker>'s <title or occasion>. Afterwards compare every part with the transcript, not just that the files exist, and redo any part that was shortened. Check that nothing is missing, repeated or silent, and tell me the length.
 ```
 
 ## Good to know
 
-- The fact check is AI work on an auto transcript. Have a scholar confirm it before relying on it.
+- The fact check is AI work on an auto transcript. Have a scholar confirm it before relying on it. "No source found" can be wrong: it once missed a hadith that is in Tabarani.
+- Neon may shorten long talks. Complete audios came out at about 87% of the video length; a shortened one was 64%.
 - The audio keeps the speaker's disputed claims, without a warning.
 - Fact check the video itself, in a new conversation. Checking a finished Malayalam audio in an old, long chat got stuck listening to the same segments over and over.
