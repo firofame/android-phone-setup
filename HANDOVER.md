@@ -24,3 +24,7 @@ The main unknown is whether a cold boot now brings both services up on its own.
 - [ ] Reboot the phone and confirm both services come up: `claude-boot.log` shows remote control past the trust prompt, and `serve.log` shows T3 reachable with a Claude turn that works.
 - [ ] Check that the expect script really answers the trust prompt. The 19 and 20 Dec boot logs end at the prompt, so it is unclear whether remote control started on those days.
 - [ ] Decide whether either service needs restarting when it crashes. Nothing restarts them until the next boot.
+
+## Rejected: full Malfoozat translation
+
+23 Dec 2026: Gemini refused to translate or read out the Malfoozat of Maulana Ilyas in full because the book is under copyright. The schedule is therefore a lesson that explains the teachings in its own words. Don't change it back to a full reading.
