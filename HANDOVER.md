@@ -27,4 +27,4 @@ The main unknown is whether a cold boot now brings both services up on its own.
 
 ## Rejected: full Malfoozat translation
 
-23 Dec 2026: Gemini refused to translate or read out the Malfoozat of Maulana Ilyas in full because the book is under copyright. The schedule is therefore a lesson that explains the teachings in its own words. Don't change it back to a full reading. The source is the Urdu original, at the user's request for authenticity; don't swap in the English edition, even though its text is easier to read.
+23 Dec 2026: Gemini refused to translate or read out the Malfoozat of Maulana Ilyas in full because the book is under copyright. The schedule is therefore a lesson that explains the teachings in its own words. Don't change it back to a full reading. The source is the Urdu original, at the user's request for authenticity; don't swap in the English edition, even though its text is easier to read. Its Gemini schedule was deleted on 25 Dec 2026 at the user's request; the plan stays in `gemini/`.
